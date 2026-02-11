@@ -1,0 +1,23 @@
+{
+  "name": "ddd-e-commerce-api",
+  "version": "1.0.0",
+  "description": "structure services around business domains, isolating domain logic from transport and infrastructure, and use application-layer use cases to orchestrate workflows.”",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/milen-ale/DDD-E-commerce-API.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/milen-ale/DDD-E-commerce-API/issues"
+  },
+  "homepage": "https://github.com/milen-ale/DDD-E-commerce-API#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
